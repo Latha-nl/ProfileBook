@@ -1,0 +1,81 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\08c709e5-234d-4f36-b242-08ed29a64f62.jpg",
+      "PackagePath": "staticwebassets\\uploads\\08c709e5-234d-4f36-b242-08ed29a64f62.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\59cb54ad-63e5-4d90-a547-ce47706bfc98.jpg",
+      "PackagePath": "staticwebassets\\uploads\\59cb54ad-63e5-4d90-a547-ce47706bfc98.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\71ab45ec-96ed-4ceb-ad1b-1bcdaf3ac358.jpg",
+      "PackagePath": "staticwebassets\\uploads\\71ab45ec-96ed-4ceb-ad1b-1bcdaf3ac358.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\bb2a586e-f8c7-4d34-8411-f9933abbda6d.jpg",
+      "PackagePath": "staticwebassets\\uploads\\bb2a586e-f8c7-4d34-8411-f9933abbda6d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\d917cf83-35f1-41b3-91a5-fb02d8820328.jpg",
+      "PackagePath": "staticwebassets\\uploads\\d917cf83-35f1-41b3-91a5-fb02d8820328.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\069d3cce646242159a2a6797aedce901.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\069d3cce646242159a2a6797aedce901.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\5def97556e3a4297ac4a6417e96276f7.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\5def97556e3a4297ac4a6417e96276f7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\bdc66533eb9d4f698834488a005075ef.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\bdc66533eb9d4f698834488a005075ef.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\c0b09d3bac1b4a6f959ef9ebe5fc2b72.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\c0b09d3bac1b4a6f959ef9ebe5fc2b72.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\ec9528f930b3498588f637af6b1b1780.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\ec9528f930b3498588f637af6b1b1780.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\f39b6f1f8fba4375999faaca4e7dabf2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\f39b6f1f8fba4375999faaca4e7dabf2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\posts\\f90a1553c5f4472baac3f28227455f81.jpg",
+      "PackagePath": "staticwebassets\\uploads\\posts\\f90a1553c5f4472baac3f28227455f81.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\profiles\\5cbf842dad364e25a431de67610e363f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\5cbf842dad364e25a431de67610e363f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\profiles\\ba381234856d4cc08e6520eac7adafc9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\ba381234856d4cc08e6520eac7adafc9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\vinay\\OneDrive\\Desktop\\project\\profilebook\\profilebook-backend\\wwwroot\\uploads\\profiles\\d42bebaa64294d51b2bc3866accd4c05.jpg",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\d42bebaa64294d51b2bc3866accd4c05.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ProfileBook.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ProfileBook.API.props",
+      "PackagePath": "build\\ProfileBook.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ProfileBook.API.props",
+      "PackagePath": "buildMultiTargeting\\ProfileBook.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ProfileBook.API.props",
+      "PackagePath": "buildTransitive\\ProfileBook.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

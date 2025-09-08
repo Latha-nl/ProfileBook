@@ -1,0 +1,194 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ProfileBook.API</name>
+    </assembly>
+    <members>
+        <member name="P:ProfileBook.API.Controllers.MessageController.SendMessageRequest.ReceiverUsername">
+            <summary>Optional: receiver username for direct message</summary>
+        </member>
+        <member name="P:ProfileBook.API.Controllers.MessageController.SendMessageRequest.GroupId">
+            <summary>Optional: group id for group message</summary>
+        </member>
+        <member name="T:ProfileBook.API.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddUserTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddPostTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddPostTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddPostTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddPostTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddGroupTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddMessageTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessageTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessageTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessageTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddUserEmail">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserEmail.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserEmail.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddUserEmail.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddReportsTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddReportsTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddReportsTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddReportsTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddGroupMembers">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupMembers.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupMembers.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddGroupMembers.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddCommentsAndLikes">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddCommentsAndLikes.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddCommentsAndLikes.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddCommentsAndLikes.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddMessagingCommentsLikes">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessagingCommentsLikes.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessagingCommentsLikes.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddMessagingCommentsLikes.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.Update_Message_Mapping">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.Update_Message_Mapping.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.Update_Message_Mapping.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.Update_Message_Mapping.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.AddNewStuffHere">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddNewStuffHere.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddNewStuffHere.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.AddNewStuffHere.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.tenth">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.CreateReportsTable">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.CreateReportsTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.CreateReportsTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.CreateReportsTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:ProfileBook.API.Migrations.tenth1">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth1.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth1.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ProfileBook.API.Migrations.tenth1.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
